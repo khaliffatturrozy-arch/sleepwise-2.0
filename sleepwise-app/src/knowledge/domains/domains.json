@@ -1,0 +1,75 @@
+{
+  "metadata": {
+    "fileId": "sw-domains",
+    "version": "1.0.0",
+    "lastUpdated": "2026-05-15",
+    "schema": "domain-schema-v1",
+    "description": "Sleep health domain definitions",
+    "totalRecords": 7
+  },
+  "records": [
+    {
+      "domain_id": "sleep_architecture",
+      "name": "Sleep Architecture",
+      "description": "Structural organization of sleep including duration, latency, and continuity",
+      "icon": "sleep_architecture",
+      "color": "#4A90D9",
+      "related_variables": ["SW-SLP-001", "SW-SLP-002", "SW-SLP-003"],
+      "evidence_strength": "High"
+    },
+    {
+      "domain_id": "sleep_quality",
+      "name": "Sleep Quality",
+      "description": "Subjective and objective measures of sleep quality and efficiency",
+      "icon": "sleep_quality",
+      "color": "#7B68EE",
+      "related_variables": ["SW-SLP-004"],
+      "evidence_strength": "High"
+    },
+    {
+      "domain_id": "circadian_rhythm",
+      "name": "Circadian Rhythm",
+      "description": "Timing and regularity of the sleep-wake cycle and biological clock function",
+      "icon": "circadian",
+      "color": "#F0A500",
+      "related_variables": ["SW-CIR-001"],
+      "evidence_strength": "High"
+    },
+    {
+      "domain_id": "cardiovascular",
+      "name": "Cardiovascular",
+      "description": "Heart and circulatory system function during sleep and recovery",
+      "icon": "heart",
+      "color": "#E74C3C",
+      "related_variables": ["SW-CVS-001", "SW-CVS-002"],
+      "evidence_strength": "High"
+    },
+    {
+      "domain_id": "respiratory",
+      "name": "Respiratory",
+      "description": "Breathing patterns and respiratory function during sleep",
+      "icon": "lungs",
+      "color": "#3498DB",
+      "related_variables": ["SW-RES-001"],
+      "evidence_strength": "High"
+    },
+    {
+      "domain_id": "autonomic_nervous_system",
+      "name": "Autonomic Nervous System",
+      "description": "Autonomic regulation including sympathetic and parasympathetic balance",
+      "icon": "nervous_system",
+      "color": "#2ECC71",
+      "related_variables": ["SW-CVS-001", "SW-MHL-001"],
+      "evidence_strength": "High"
+    },
+    {
+      "domain_id": "cognitive",
+      "name": "Cognitive",
+      "description": "Cognitive function, mood, and mental health factors affecting sleep",
+      "icon": "brain",
+      "color": "#9B59B6",
+      "related_variables": ["SW-MHL-001"],
+      "evidence_strength": "Moderate"
+    }
+  ]
+}

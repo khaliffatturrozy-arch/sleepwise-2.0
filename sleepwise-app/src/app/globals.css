@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+@theme {
+  --color-bg-base: #FAF7F2;
+  --color-bg-surface: #F5F0E8;
+  --color-bg-elevated: #FEFCF8;
+
+  --color-text-primary: #2C2C2A;
+  --color-text-secondary: #6B6560;
+  --color-text-tertiary: #9C948C;
+  --color-text-inverse: #F0EDE8;
+
+  --color-accent-default: #8A9B7D;
+  --color-accent-strong: #6E7F62;
+  --color-accent-subtle: #E8EDE0;
+
+  --color-bronze-default: #C4A882;
+  --color-bronze-strong: #A68B6A;
+  --color-bronze-subtle: #EDE4D8;
+
+  --color-border-default: #E3DDD4;
+  --color-border-strong: #C8C0B6;
+  --color-divider: #EDE8E0;
+
+  --color-danger-base: #B87A6A;
+  --color-danger-bg: #F5EBE6;
+  --color-danger-border: #E0CFC8;
+
+  --font-serif: var(--font-eb-garamond), "Georgia", "Times New Roman", serif;
+  --font-sans: var(--font-inter), "Inter", system-ui, -apple-system, sans-serif;
+}
+
+body {
+  background-color: var(--color-bg-base);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@layer base {
+  * {
+    box-sizing: border-box;
+  }
+
+  html {
+    -webkit-tap-highlight-color: transparent;
+  }
+}

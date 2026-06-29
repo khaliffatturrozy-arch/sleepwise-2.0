@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "fileId": "sw-recommendations-clinical",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "recommendation-schema-v1",
+    "description": "Clinical referral indicators for sleep health professionals",
+    "totalRecords": 4
+  },
+  "records": [
+    {
+      "recommendation_id": "REC-CLN-001",
+      "title": "Refer for Polysomnography if Sleep Apnea Suspected",
+      "description": "Patients with witnessed apneas, loud snoring, gasping at night, excessive daytime sleepiness (ESS >10), or elevated respiratory rate should be referred for attended polysomnography.",
+      "category": "clinical_referral",
+      "evidence_level": "High",
+      "conditions": ["snoring_with_apneas", "excessive_daytime_sleepiness", "morning_headache", "rr_>20"],
+      "priority": 1,
+      "tags": ["sleep_apnea", "polysomnography", "referral", "respiratory"],
+      "icon": "referral_sleep"
+    },
+    {
+      "recommendation_id": "REC-CLN-002",
+      "title": "Refer for CBT-I if Chronic Insomnia Persists",
+      "description": "Patients with chronic insomnia (>3 months) who have not responded to sleep hygiene education should be referred to a CBT-I specialist for structured cognitive behavioral therapy.",
+      "category": "clinical_referral",
+      "evidence_level": "High",
+      "conditions": ["chronic_insomnia", "sol_>30min_and_waso_>30min", "sleep_efficiency_<80%"],
+      "priority": 1,
+      "tags": ["cbt-i", "insomnia", "therapy", "referral"],
+      "icon": "referral_cbt"
+    },
+    {
+      "recommendation_id": "REC-CLN-003",
+      "title": "Refer for Circadian Rhythm Evaluation if Severe Social Jet Lag",
+      "description": "Patients with bedtime variability >90 minutes, extreme chronotype mismatch, or suspected delayed/advanced sleep phase disorder should be evaluated by a sleep medicine specialist.",
+      "category": "clinical_referral",
+      "evidence_level": "Moderate",
+      "conditions": ["btv_>90min", "social_jet_lag_>2h", "suspected_phase_disorder"],
+      "priority": 2,
+      "tags": ["circadian", "phase_disorder", "specialist", "referral"],
+      "icon": "referral_circadian"
+    },
+    {
+      "recommendation_id": "REC-CLN-004",
+      "title": "Refer for Restless Legs Syndrome Evaluation",
+      "description": "Patients reporting uncomfortable leg sensations at rest with an urge to move, particularly in the evening, should be evaluated for RLS and iron deficiency.",
+      "category": "clinical_referral",
+      "evidence_level": "High",
+      "conditions": ["leg_discomfort_at_night", "urge_to_move", "sol_>30min", "periodic_limb_movements"],
+      "priority": 2,
+      "tags": ["rls", "neurology", "iron", "movement_disorder"],
+      "icon": "referral_rls"
+    }
+  ]
+}

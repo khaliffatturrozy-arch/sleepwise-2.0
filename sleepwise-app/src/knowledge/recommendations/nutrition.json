@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "fileId": "sw-recommendations-nutrition",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "recommendation-schema-v1",
+    "description": "Nutritional recommendations for sleep optimization",
+    "totalRecords": 4
+  },
+  "records": [
+    {
+      "recommendation_id": "REC-NUT-001",
+      "title": "Avoid Caffeine After 2 PM",
+      "description": "Caffeine has a half-life of 5-6 hours. Consuming caffeine after early afternoon can significantly delay sleep onset and reduce sleep quality.",
+      "category": "nutrition",
+      "evidence_level": "High",
+      "conditions": ["sol_>30min", "light_sleep", "waking_during_night"],
+      "priority": 1,
+      "tags": ["caffeine", "stimulants", "diet", "evening"],
+      "icon": "no_caffeine"
+    },
+    {
+      "recommendation_id": "REC-NUT-002",
+      "title": "Limit Alcohol Within 3 Hours of Bedtime",
+      "description": "Alcohol fragments sleep, suppresses REM sleep, and aggravates sleep-disordered breathing. Avoid at least 3 hours before bed.",
+      "category": "nutrition",
+      "evidence_level": "High",
+      "conditions": ["fragmented_sleep", "rem_reduction", "snoring", "sleep_apnea"],
+      "priority": 2,
+      "tags": ["alcohol", "rem", "sleep_fragmentation", "diet"],
+      "icon": "no_alcohol"
+    },
+    {
+      "recommendation_id": "REC-NUT-003",
+      "title": "Consume Magnesium-Rich Foods in the Evening",
+      "description": "Magnesium supports GABA function and muscle relaxation. Include foods like leafy greens, nuts, seeds, or consider a magnesium glycinate supplement.",
+      "category": "nutrition",
+      "evidence_level": "Moderate",
+      "conditions": ["muscle_tension", "restless_leg_syndrome", "difficulty_relaxing"],
+      "priority": 3,
+      "tags": ["magnesium", "supplements", "relaxation", "minerals"],
+      "icon": "magnesium"
+    },
+    {
+      "recommendation_id": "REC-NUT-004",
+      "title": "Avoid Heavy Meals Within 3 Hours of Bedtime",
+      "description": "Large, high-fat, or spicy meals close to bedtime can cause discomfort, acid reflux, and disrupt sleep continuity.",
+      "category": "nutrition",
+      "evidence_level": "Moderate",
+      "conditions": ["acid_reflux", "indigestion", "nighttime_awakenings", "waso_>30min"],
+      "priority": 2,
+      "tags": ["diet", "meal_timing", "digestion", "reflux"],
+      "icon": "no_heavy_meals"
+    }
+  ]
+}

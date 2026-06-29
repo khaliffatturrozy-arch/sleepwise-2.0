@@ -1,0 +1,78 @@
+{
+  "metadata": {
+    "fileId": "sw-recommendations-behavioral",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "recommendation-schema-v1",
+    "description": "Behavioral recommendations for improving sleep health",
+    "totalRecords": 6
+  },
+  "records": [
+    {
+      "recommendation_id": "REC-BEH-001",
+      "title": "Establish a Consistent Sleep-Wake Schedule",
+      "description": "Go to bed and wake up at the same time every day, including weekends, to reinforce circadian rhythm stability.",
+      "category": "behavioral",
+      "evidence_level": "High",
+      "conditions": ["bedtime_variability_>60min", "social_jet_lag", "sleep_onset_difficulty"],
+      "priority": 1,
+      "tags": ["circadian", "consistency", "routine", "core_hygiene"],
+      "icon": "schedule"
+    },
+    {
+      "recommendation_id": "REC-BEH-002",
+      "title": "Implement a Wind-Down Routine",
+      "description": "Dedicate 30-60 minutes before bed to relaxing, low-stimulation activities to reduce cognitive arousal.",
+      "category": "behavioral",
+      "evidence_level": "High",
+      "conditions": ["sol_>30min", "pre_sleep_anxiety", "racing_thoughts"],
+      "priority": 1,
+      "tags": ["relaxation", "routine", "arousal_reduction"],
+      "icon": "wind_down"
+    },
+    {
+      "recommendation_id": "REC-BEH-003",
+      "title": "Limit Bedroom to Sleep and Sex Only",
+      "description": "Strengthen the psychological association between bed and sleep by avoiding work, eating, or screen time in bed.",
+      "category": "behavioral",
+      "evidence_level": "High",
+      "conditions": ["sleep_efficiency_<85%", "conditioned_arousal", "chronic_insomnia"],
+      "priority": 2,
+      "tags": ["stimulus_control", "sleep_hygiene", "conditioning"],
+      "icon": "bedroom"
+    },
+    {
+      "recommendation_id": "REC-BEH-004",
+      "title": "Practice the Quarter-Hour Rule",
+      "description": "If unable to fall asleep within 15 minutes, get out of bed and engage in a quiet activity until sleepy again.",
+      "category": "behavioral",
+      "evidence_level": "High",
+      "conditions": ["sol_>30min", "frustration_at_bedtime", "conditioned_arousal"],
+      "priority": 2,
+      "tags": ["stimulus_control", "sleep_onset", "cognitive"],
+      "icon": "get_up"
+    },
+    {
+      "recommendation_id": "REC-BEH-005",
+      "title": "Restrict Time in Bed to Actual Sleep Time",
+      "description": "Limit total time in bed to approximate actual sleep duration to consolidate sleep and improve efficiency.",
+      "category": "behavioral",
+      "evidence_level": "High",
+      "conditions": ["sleep_efficiency_<80%", "chronic_insomnia", "fragmented_sleep"],
+      "priority": 3,
+      "tags": ["sleep_restriction", "consolidation", "insomnia_therapy"],
+      "icon": "restrict"
+    },
+    {
+      "recommendation_id": "REC-BEH-006",
+      "title": "Keep a Worry Journal Before Bed",
+      "description": "Write down worries, to-dos, and concerns 1-2 hours before bed to offload cognitive load and reduce pre-sleep rumination.",
+      "category": "behavioral",
+      "evidence_level": "Moderate",
+      "conditions": ["pre_sleep_anxiety", "racing_thoughts", "stress"],
+      "priority": 3,
+      "tags": ["cognitive", "anxiety", "journaling", "arousal_reduction"],
+      "icon": "journal"
+    }
+  ]
+}

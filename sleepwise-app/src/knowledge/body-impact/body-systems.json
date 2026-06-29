@@ -1,0 +1,68 @@
+{
+  "metadata": {
+    "fileId": "sw-body-systems",
+    "version": "1.0.0",
+    "lastUpdated": "2026-05-20",
+    "schema": "body-system-schema-v1",
+    "description": "Body system mappings for sleep health impact assessment",
+    "totalRecords": 7
+  },
+  "records": [
+    {
+      "system_id": "BODY-CVS",
+      "name": "Cardiovascular System",
+      "description": "Heart and blood vessels; sleep deprivation increases sympathetic tone, elevates BP, and promotes vascular inflammation",
+      "related_variables": ["SW-CVS-001", "SW-CVS-002", "SW-SLP-001"],
+      "icon_name": "heart",
+      "color": "#E74C3C"
+    },
+    {
+      "system_id": "BODY-RES",
+      "name": "Respiratory System",
+      "description": "Lungs and airways; sleep-disordered breathing ranges from snoring to obstructive sleep apnea",
+      "related_variables": ["SW-RES-001", "SW-SLP-003"],
+      "icon_name": "lungs",
+      "color": "#3498DB"
+    },
+    {
+      "system_id": "BODY-NVS",
+      "name": "Nervous System",
+      "description": "Brain, spinal cord, and peripheral nerves; sleep is essential for glymphatic clearance, memory consolidation, and neural repair",
+      "related_variables": ["SW-MHL-001", "SW-SLP-002", "SW-CVS-001"],
+      "icon_name": "brain",
+      "color": "#9B59B6"
+    },
+    {
+      "system_id": "BODY-END",
+      "name": "Endocrine System",
+      "description": "Hormonal regulation; sleep regulates cortisol, growth hormone, leptin, ghrelin, and melatonin secretion",
+      "related_variables": ["SW-SLP-001", "SW-CIR-001", "SW-SLP-004"],
+      "icon_name": "glands",
+      "color": "#F39C12"
+    },
+    {
+      "system_id": "BODY-MSK",
+      "name": "Musculoskeletal System",
+      "description": "Muscles, bones, and joints; sleep is essential for muscle repair, growth hormone release, and recovery from physical activity",
+      "related_variables": ["SW-SLP-001", "SW-SLP-003"],
+      "icon_name": "muscles",
+      "color": "#E67E22"
+    },
+    {
+      "system_id": "BODY-IMM",
+      "name": "Immune System",
+      "description": "Defense against pathogens; sleep deprivation impairs immune function, reduces antibody production, and increases inflammation",
+      "related_variables": ["SW-SLP-001", "SW-CVS-001"],
+      "icon_name": "shield",
+      "color": "#2ECC71"
+    },
+    {
+      "system_id": "BODY-DIG",
+      "name": "Digestive System",
+      "description": "Gastrointestinal tract; sleep disruption alters gut microbiome, increases intestinal permeability, and disrupts appetite regulation",
+      "related_variables": ["SW-SLP-001", "SW-CIR-001"],
+      "icon_name": "digestive",
+      "color": "#1ABC9C"
+    }
+  ]
+}

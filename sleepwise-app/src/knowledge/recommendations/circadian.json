@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "fileId": "sw-recommendations-circadian",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "recommendation-schema-v1",
+    "description": "Circadian rhythm support recommendations",
+    "totalRecords": 4
+  },
+  "records": [
+    {
+      "recommendation_id": "REC-CIR-001",
+      "title": "Get Morning Sunlight Exposure",
+      "description": "Expose eyes to natural outdoor light within 30 minutes of waking for at least 15-30 minutes to set the circadian clock.",
+      "category": "circadian",
+      "evidence_level": "High",
+      "conditions": ["delayed_sleep_phase", "morning_grogginess", "depression", "circadian_disruption"],
+      "priority": 1,
+      "tags": ["light_therapy", "circadian", "morning_routine", "zeitgeber"],
+      "icon": "sunlight"
+    },
+    {
+      "recommendation_id": "REC-CIR-002",
+      "title": "Maintain a Consistent Meal Timing Schedule",
+      "description": "Eat meals at regular times each day, particularly breakfast, to reinforce peripheral circadian clocks and regulate metabolism.",
+      "category": "circadian",
+      "evidence_level": "Moderate",
+      "conditions": ["irregular_schedule", "circadian_disruption", "metabolic_syndrome"],
+      "priority": 2,
+      "tags": ["meal_timing", "circadian", "metabolism", "peripheral_clocks"],
+      "icon": "meal_schedule"
+    },
+    {
+      "recommendation_id": "REC-CIR-003",
+      "title": "Avoid Bright Light Exposure Before Bed",
+      "description": "Dim all lights 1-2 hours before bedtime and avoid overhead lighting to allow natural melatonin rise.",
+      "category": "circadian",
+      "evidence_level": "High",
+      "conditions": ["sol_>30min", "circadian_disruption", "evening_alertness"],
+      "priority": 1,
+      "tags": ["light", "melatonin", "evening_routine", "circadian"],
+      "icon": "dim_light"
+    },
+    {
+      "recommendation_id": "REC-CIR-004",
+      "title": "Align Work and Social Schedules with Chronotype",
+      "description": "Structure demanding cognitive tasks during peak alertness periods and reserve rest periods aligned with natural energy dips.",
+      "category": "circadian",
+      "evidence_level": "Moderate",
+      "conditions": ["chronotype_mismatch", "social_jet_lag", "daytime_fatigue"],
+      "priority": 3,
+      "tags": ["chronotype", "scheduling", "productivity", "circadian_alignment"],
+      "icon": "chronotype"
+    }
+  ]
+}

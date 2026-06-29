@@ -1,0 +1,48 @@
+{
+  "metadata": {
+    "fileId": "sw-knowledge-journal",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-15",
+    "schema": "journal-schema-v1",
+    "description": "Change journal tracking all modifications to the knowledge layer",
+    "totalRecords": 3
+  },
+  "records": [
+    {
+      "entry_id": "JRN-001",
+      "date": "2026-06-01",
+      "author": "SleepWise Knowledge Team",
+      "type": "add",
+      "target": "variables/sw-sleep.json",
+      "summary": "Initial release of core sleep architecture variables including TST, SOL, WASO, SE, HRV, RHR, BTV, RR, TEMP, and PSM",
+      "affected_variables": ["SW-SLP-001", "SW-SLP-002", "SW-SLP-003", "SW-SLP-004", "SW-CVS-001", "SW-CVS-002", "SW-CIR-001", "SW-RES-001", "SW-ENV-001", "SW-MHL-001"],
+      "reason": "Foundational variable set needed for sleep health assessment engine",
+      "reviewed_by": "Clinical Review Board",
+      "rollback_procedure": "Remove sw-sleep.json from variables directory and clear cache"
+    },
+    {
+      "entry_id": "JRN-002",
+      "date": "2026-06-10",
+      "author": "SleepWise Knowledge Team",
+      "type": "add",
+      "target": "relationships/graph.json",
+      "summary": "Initial knowledge graph with 12 edges linking sleep variables to clinical outcomes and each other",
+      "affected_variables": ["SW-SLP-001", "SW-SLP-002", "SW-SLP-003", "SW-SLP-004", "SW-CVS-001", "SW-CVS-002", "SW-CIR-001", "SW-RES-001", "SW-ENV-001", "SW-MHL-001"],
+      "reason": "Enable graph-based inference and cross-variable relationship analysis",
+      "reviewed_by": "Clinical Review Board",
+      "rollback_procedure": "Remove graph.json from relationships directory and clear cache"
+    },
+    {
+      "entry_id": "JRN-003",
+      "date": "2026-06-15",
+      "author": "SleepWise Knowledge Team",
+      "type": "update",
+      "target": "rules/rules.json",
+      "summary": "Updated sleep apnea screening trigger threshold from >22 to >20 bpm based on new evidence and added Recovery Deficit Detection rule (RULE-009)",
+      "affected_variables": ["SW-RES-001", "SW-CVS-001", "SW-SLP-001"],
+      "reason": "Updated clinical thresholds per latest AASM guidelines and expanded autonomic assessment coverage",
+      "reviewed_by": "Clinical Review Board",
+      "rollback_procedure": "Restore rules.json from backup v1.0.0 and clear cache"
+    }
+  ]
+}

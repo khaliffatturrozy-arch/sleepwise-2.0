@@ -1,0 +1,130 @@
+{
+  "metadata": {
+    "fileId": "sw-rules",
+    "version": "1.1.0",
+    "lastUpdated": "2026-06-10",
+    "schema": "rule-schema-v1",
+    "description": "Inference rules for sleep health analysis",
+    "totalRecords": 9
+  },
+  "records": [
+    {
+      "rule_id": "RULE-001",
+      "name": "Insomnia Risk Detection",
+      "domain": "sleep_architecture",
+      "conditions": [
+        { "variable": "SW-SLP-002", "operator": ">", "value": 30 },
+        { "variable": "SW-SLP-003", "operator": ">", "value": 30 },
+        { "variable": "SW-SLP-004", "operator": "<", "value": 85 }
+      ],
+      "priority": 1,
+      "action": "raise_flag",
+      "evidence_ids": ["C001", "C010"],
+      "cooldown_hours": 24
+    },
+    {
+      "rule_id": "RULE-002",
+      "name": "Short Sleep Duration Alert",
+      "domain": "sleep_architecture",
+      "conditions": [
+        { "variable": "SW-SLP-001", "operator": "<", "value": 6 }
+      ],
+      "priority": 1,
+      "action": "raise_flag",
+      "evidence_ids": ["C001", "C012"],
+      "cooldown_hours": 12
+    },
+    {
+      "rule_id": "RULE-003",
+      "name": "Circadian Disruption Detection",
+      "domain": "circadian_rhythm",
+      "conditions": [
+        { "variable": "SW-CIR-001", "operator": ">", "value": 60 }
+      ],
+      "priority": 2,
+      "action": "raise_flag",
+      "evidence_ids": ["C006", "C011"],
+      "cooldown_hours": 48
+    },
+    {
+      "rule_id": "RULE-004",
+      "name": "Cardiovascular Strain Indicator",
+      "domain": "cardiovascular",
+      "conditions": [
+        { "variable": "SW-CVS-001", "operator": "<", "value": 25 },
+        { "variable": "SW-CVS-002", "operator": ">", "value": 75 }
+      ],
+      "priority": 2,
+      "action": "raise_flag",
+      "evidence_ids": ["C003", "C008"],
+      "cooldown_hours": 24
+    },
+    {
+      "rule_id": "RULE-005",
+      "name": "Sleep Apnea Screening Trigger",
+      "domain": "respiratory",
+      "conditions": [
+        { "variable": "SW-RES-001", "operator": ">", "value": 20 },
+        { "variable": "SW-SLP-003", "operator": ">", "value": 30 }
+      ],
+      "priority": 1,
+      "action": "suggest_referral",
+      "evidence_ids": ["C009", "C017"],
+      "cooldown_hours": 72
+    },
+    {
+      "rule_id": "RULE-006",
+      "name": "Pre-Sleep Anxiety Impact",
+      "domain": "cognitive",
+      "conditions": [
+        { "variable": "SW-MHL-001", "operator": "<", "value": 5 },
+        { "variable": "SW-SLP-002", "operator": ">", "value": 30 }
+      ],
+      "priority": 2,
+      "action": "suggest_intervention",
+      "evidence_ids": ["C002", "C013"],
+      "cooldown_hours": 24
+    },
+    {
+      "rule_id": "RULE-007",
+      "name": "Environmental Disruption Check",
+      "domain": "environmental",
+      "conditions": [
+        { "variable": "SW-ENV-001", "operator": ">", "value": 24 },
+        { "variable": "SW-ENV-001", "operator": "<", "value": 16 }
+      ],
+      "priority": 3,
+      "action": "suggest_change",
+      "evidence_ids": ["C020", "C030"],
+      "cooldown_hours": 48
+    },
+    {
+      "rule_id": "RULE-008",
+      "name": "Good Sleep Health Confirmation",
+      "domain": "sleep_architecture",
+      "conditions": [
+        { "variable": "SW-SLP-001", "operator": ">=", "value": 7 },
+        { "variable": "SW-SLP-002", "operator": "<=", "value": 20 },
+        { "variable": "SW-SLP-003", "operator": "<=", "value": 20 },
+        { "variable": "SW-SLP-004", "operator": ">=", "value": 90 }
+      ],
+      "priority": 1,
+      "action": "positive_reinforcement",
+      "evidence_ids": ["C001", "C007"],
+      "cooldown_hours": 168
+    },
+    {
+      "rule_id": "RULE-009",
+      "name": "Recovery Deficit Detection",
+      "domain": "autonomic_nervous_system",
+      "conditions": [
+        { "variable": "SW-CVS-001", "operator": "<", "value": 30 },
+        { "variable": "SW-SLP-001", "operator": "<", "value": 6 }
+      ],
+      "priority": 2,
+      "action": "raise_flag",
+      "evidence_ids": ["C003", "C019"],
+      "cooldown_hours": 24
+    }
+  ]
+}

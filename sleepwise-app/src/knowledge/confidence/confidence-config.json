@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "fileId": "sw-confidence-config",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "confidence-schema-v1",
+    "description": "Confidence scoring weights and thresholds for sleep health recommendations",
+    "totalRecords": 1
+  },
+  "records": [
+    {
+      "version": "1.0.0",
+      "weights": {
+        "data_quality": 0.25,
+        "history_length": 0.15,
+        "evidence_strength": 0.30,
+        "rule_match": 0.20,
+        "ai_confidence": 0.10
+      },
+      "thresholds": {
+        "display": {
+          "min_confidence": 0.3,
+          "description": "Minimum confidence to display recommendations to the user"
+        },
+        "disclaimer": {
+          "min_confidence": 0.5,
+          "max_confidence": 0.7,
+          "description": "Confidence range requiring a disclaimer about recommendation strength"
+        },
+        "review": {
+          "min_confidence": 0.0,
+          "max_confidence": 0.3,
+          "description": "Confidence below this range requires clinical review before display"
+        }
+      },
+      "calibration_rules": [
+        {
+          "condition": "missing_data > 30%",
+          "adjustment": -0.15,
+          "reason": "Insufficient data to make reliable assessment"
+        },
+        {
+          "condition": "history_length < 7 days",
+          "adjustment": -0.20,
+          "reason": "Too short observation period for pattern detection"
+        },
+        {
+          "condition": "conflicting_evidence high",
+          "adjustment": -0.10,
+          "reason": "Evidence base contains contradictory findings"
+        },
+        {
+          "condition": "acute_symptoms present",
+          "adjustment": -0.25,
+          "reason": "Acute symptoms may skew baseline measurements"
+        },
+        {
+          "condition": "rule_match_count >= 3",
+          "adjustment": 0.10,
+          "reason": "Multiple rule matches increase confidence in assessment"
+        },
+        {
+          "condition": "evidence_strength High",
+          "adjustment": 0.15,
+          "reason": "Strong evidence base supports recommendation"
+        }
+      ]
+    }
+  ]
+}

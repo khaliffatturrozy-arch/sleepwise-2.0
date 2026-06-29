@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "fileId": "sw-recommendations-exercise",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "recommendation-schema-v1",
+    "description": "Exercise recommendations for sleep improvement",
+    "totalRecords": 4
+  },
+  "records": [
+    {
+      "recommendation_id": "REC-EXR-001",
+      "title": "Engage in Daily Moderate Aerobic Exercise",
+      "description": "At least 30 minutes of moderate aerobic activity (brisk walking, cycling, swimming) daily improves sleep quality and reduces sleep onset latency.",
+      "category": "exercise",
+      "evidence_level": "High",
+      "conditions": ["sol_>30min", "light_sleep", "daytime_fatigue", "anxiety"],
+      "priority": 1,
+      "tags": ["aerobic", "exercise", "sleep_quality", "physical_activity"],
+      "icon": "aerobic"
+    },
+    {
+      "recommendation_id": "REC-EXR-002",
+      "title": "Incorporate Strength Training Twice Weekly",
+      "description": "Resistance training 2-3 times per week improves sleep efficiency and reduces insomnia symptoms independent of aerobic exercise.",
+      "category": "exercise",
+      "evidence_level": "Moderate",
+      "conditions": ["sleep_efficiency_<85%", "poor_sleep_quality", "sarcopenia"],
+      "priority": 2,
+      "tags": ["strength", "resistance", "exercise", "sleep_efficiency"],
+      "icon": "strength"
+    },
+    {
+      "recommendation_id": "REC-EXR-003",
+      "title": "Practice Evening Stretching or Yoga",
+      "description": "Gentle stretching or restorative yoga in the evening reduces muscle tension and activates the parasympathetic nervous system to prepare for sleep.",
+      "category": "exercise",
+      "evidence_level": "Moderate",
+      "conditions": ["muscle_tension", "stress", "sol_>30min", "pre_sleep_anxiety"],
+      "priority": 2,
+      "tags": ["yoga", "stretching", "parasympathetic", "evening_routine"],
+      "icon": "yoga"
+    },
+    {
+      "recommendation_id": "REC-EXR-004",
+      "title": "Avoid Vigorous Exercise Within 2 Hours of Bedtime",
+      "description": "High-intensity exercise too close to bedtime can elevate core temperature, heart rate, and sympathetic activation, interfering with sleep initiation.",
+      "category": "exercise",
+      "evidence_level": "Moderate",
+      "conditions": ["sol_>30min", "evening_alertness", "elevated_body_temperature"],
+      "priority": 3,
+      "tags": ["exercise_timing", "intensity", "sympathetic", "recovery"],
+      "icon": "no_vigorous"
+    }
+  ]
+}

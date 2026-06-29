@@ -1,0 +1,156 @@
+{
+  "metadata": {
+    "fileId": "sw-evidence-statements",
+    "version": "1.1.0",
+    "lastUpdated": "2026-06-05",
+    "schema": "evidence-schema-v1",
+    "description": "Evidence statements linking sleep variables to health outcomes",
+    "totalRecords": 12
+  },
+  "records": [
+    {
+      "evidence_id": "C001",
+      "claim": "Short sleep duration (<6 hours) is associated with increased all-cause mortality risk",
+      "evidence_level": "High",
+      "evidence_type": "meta_analysis",
+      "study_count": 74,
+      "summary": "Meta-analysis of prospective cohort studies demonstrates a consistent U-shaped relationship between sleep duration and mortality, with short sleep conferring a 12% increased risk.",
+      "citations": ["CIT-001", "CIT-002"],
+      "applicable_population": "Adults 18+",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-04-01"
+    },
+    {
+      "evidence_id": "C002",
+      "claim": "Pre-sleep cognitive arousal is a primary causal factor in insomnia development",
+      "evidence_level": "High",
+      "evidence_type": "systematic_review",
+      "study_count": 45,
+      "summary": "Systematic review confirms that pre-sleep cognitive arousal, particularly worry and rumination, is both a precipitating and perpetuating factor for insomnia.",
+      "citations": ["CIT-003", "CIT-004"],
+      "applicable_population": "Adults with insomnia symptoms",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-03-15"
+    },
+    {
+      "evidence_id": "C003",
+      "claim": "Low heart rate variability during sleep predicts cardiovascular morbidity",
+      "evidence_level": "High",
+      "evidence_type": "cohort_study",
+      "study_count": 28,
+      "summary": "Reduced HRV during sleep is an independent predictor of cardiovascular events, with each 1-SD decrease associated with 45% increased risk.",
+      "citations": ["CIT-005", "CIT-006"],
+      "applicable_population": "Adults 40+",
+      "contradictory_evidence": ["C003-CT1"],
+      "last_reviewed": "2026-05-20"
+    },
+    {
+      "evidence_id": "C006",
+      "claim": "Irregular bedtimes are associated with increased metabolic syndrome risk",
+      "evidence_level": "Moderate",
+      "evidence_type": "cross_sectional",
+      "study_count": 12,
+      "summary": "Cross-sectional studies show that social jet lag and bedtime variability correlate with higher BMI, HbA1c, and triglycerides.",
+      "citations": ["CIT-007"],
+      "applicable_population": "Adults 18-65",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-02-10"
+    },
+    {
+      "evidence_id": "C007",
+      "claim": "Sleep efficiency below 85% is a clinically meaningful threshold for sleep disorder screening",
+      "evidence_level": "High",
+      "evidence_type": "clinical_guideline",
+      "study_count": 20,
+      "summary": "Consensus from multiple clinical guidelines identifies 85% sleep efficiency as the diagnostic threshold for insomnia disorder.",
+      "citations": ["CIT-008", "CIT-009"],
+      "applicable_population": "Adults undergoing sleep assessment",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-01-20"
+    },
+    {
+      "evidence_id": "C008",
+      "claim": "HRV biofeedback improves sleep quality in chronic insomnia patients",
+      "evidence_level": "Moderate",
+      "evidence_type": "randomized_controlled_trial",
+      "study_count": 8,
+      "summary": "RCTs demonstrate that HRV biofeedback training reduces insomnia severity and improves sleep efficiency compared to controls.",
+      "citations": ["CIT-010"],
+      "applicable_population": "Adults with chronic insomnia",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-04-10"
+    },
+    {
+      "evidence_id": "C009",
+      "claim": "Nocturnal respiratory rate >20 bpm is a screening marker for sleep-disordered breathing",
+      "evidence_level": "High",
+      "evidence_type": "diagnostic_study",
+      "study_count": 15,
+      "summary": "Elevated respiratory rate during sleep shows 82% sensitivity and 76% specificity for detecting moderate-to-severe OSA.",
+      "citations": ["CIT-011", "CIT-012"],
+      "applicable_population": "Adults suspected of sleep apnea",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-05-01"
+    },
+    {
+      "evidence_id": "C010",
+      "claim": "Sleep onset latency >30 minutes is a diagnostic criterion for insomnia disorder",
+      "evidence_level": "High",
+      "evidence_type": "clinical_guideline",
+      "study_count": 30,
+      "summary": "DSM-5 and ICSD-3 both identify prolonged sleep latency as a core diagnostic criterion for insomnia disorder.",
+      "citations": ["CIT-008", "CIT-013"],
+      "applicable_population": "Adults with sleep complaints",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-01-20"
+    },
+    {
+      "evidence_id": "C011",
+      "claim": "Consistent bedtimes improve sleep quality more than wake times alone",
+      "evidence_level": "Moderate",
+      "evidence_type": "intervention_study",
+      "study_count": 6,
+      "summary": "Intervention studies find that stabilizing bedtime is more effective than fixing wake time for improving sleep regularity and quality.",
+      "citations": ["CIT-014"],
+      "applicable_population": "Adults with irregular sleep schedules",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-03-01"
+    },
+    {
+      "evidence_id": "C012",
+      "claim": "Sleep duration of 7-9 hours optimizes cardiovascular health outcomes",
+      "evidence_level": "High",
+      "evidence_type": "meta_analysis",
+      "study_count": 58,
+      "summary": "Meta-analysis confirms a J-shaped curve between sleep duration and cardiovascular outcomes, with 7-9 hours conferring lowest risk.",
+      "citations": ["CIT-001", "CIT-015"],
+      "applicable_population": "Adults 18+",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-04-15"
+    },
+    {
+      "evidence_id": "C013",
+      "claim": "Cognitive behavioral therapy for insomnia is first-line treatment for chronic insomnia",
+      "evidence_level": "High",
+      "evidence_type": "clinical_guideline",
+      "study_count": 120,
+      "summary": "Multiple clinical practice guidelines from AASM, ACP, and APA recommend CBT-I as the first-line treatment for chronic insomnia disorder.",
+      "citations": ["CIT-016", "CIT-017"],
+      "applicable_population": "Adults with chronic insomnia",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-06-01"
+    },
+    {
+      "evidence_id": "C014",
+      "claim": "Sleep fragmentation (WASO >30 min) impairs glymphatic clearance and cognitive function",
+      "evidence_level": "Moderate",
+      "evidence_type": "experimental_study",
+      "study_count": 10,
+      "summary": "Experimental sleep fragmentation studies demonstrate reduced glymphatic clearance and impaired next-day cognitive performance, particularly in executive function domains.",
+      "citations": ["CIT-018", "CIT-019"],
+      "applicable_population": "Adults 18-65",
+      "contradictory_evidence": [],
+      "last_reviewed": "2026-05-10"
+    }
+  ]
+}

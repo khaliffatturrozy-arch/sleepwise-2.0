@@ -1,0 +1,132 @@
+{
+  "metadata": {
+    "fileId": "sw-knowledge-graph",
+    "version": "1.1.0",
+    "lastUpdated": "2026-06-10",
+    "schema": "edge-schema-v1",
+    "description": "Knowledge graph edges linking sleep variables to health outcomes",
+    "totalRecords": 12
+  },
+  "records": [
+    {
+      "edge_id": "EDGE-001",
+      "source_id": "SW-SLP-002",
+      "target_id": "SW-SLP-004",
+      "relationship": "decreases",
+      "strength": 0.85,
+      "evidence_ids": ["C001", "C010"],
+      "description": "Prolonged sleep onset latency directly reduces sleep efficiency by increasing the proportion of wake time in bed",
+      "effect_size": 0.72
+    },
+    {
+      "edge_id": "EDGE-002",
+      "source_id": "SW-SLP-003",
+      "target_id": "SW-SLP-004",
+      "relationship": "decreases",
+      "strength": 0.9,
+      "evidence_ids": ["C001", "C014"],
+      "description": "Wake after sleep onset is the primary contributor to reduced sleep efficiency",
+      "effect_size": 0.81
+    },
+    {
+      "edge_id": "EDGE-003",
+      "source_id": "SW-SLP-001",
+      "target_id": "SW-CVS-002",
+      "relationship": "correlates_with",
+      "strength": 0.6,
+      "evidence_ids": ["C003", "C025"],
+      "description": "Reduced total sleep time is associated with elevated resting heart rate",
+      "effect_size": 0.45
+    },
+    {
+      "edge_id": "EDGE-004",
+      "source_id": "SW-CVS-001",
+      "target_id": "SW-CVS-002",
+      "relationship": "correlates_with",
+      "strength": 0.7,
+      "evidence_ids": ["C003", "C008"],
+      "description": "Heart rate variability and resting heart rate are inversely correlated markers of autonomic function",
+      "effect_size": -0.65
+    },
+    {
+      "edge_id": "EDGE-005",
+      "source_id": "SW-MHL-001",
+      "target_id": "SW-SLP-002",
+      "relationship": "increases",
+      "strength": 0.75,
+      "evidence_ids": ["C002", "C013"],
+      "description": "Poor pre-sleep mood state increases cognitive arousal, prolonging sleep onset latency",
+      "effect_size": 0.68
+    },
+    {
+      "edge_id": "EDGE-006",
+      "source_id": "SW-CIR-001",
+      "target_id": "SW-SLP-001",
+      "relationship": "decreases",
+      "strength": 0.65,
+      "evidence_ids": ["C006", "C011"],
+      "description": "High bedtime variability disrupts circadian alignment, reducing total sleep time",
+      "effect_size": 0.55
+    },
+    {
+      "edge_id": "EDGE-007",
+      "source_id": "SW-ENV-001",
+      "target_id": "SW-SLP-003",
+      "relationship": "increases",
+      "strength": 0.5,
+      "evidence_ids": ["C020", "C030"],
+      "description": "Suboptimal sleep environment temperature increases nighttime awakenings",
+      "effect_size": 0.42
+    },
+    {
+      "edge_id": "EDGE-008",
+      "source_id": "SW-RES-001",
+      "target_id": "SW-SLP-003",
+      "relationship": "increases",
+      "strength": 0.8,
+      "evidence_ids": ["C009", "C017"],
+      "description": "Elevated respiratory rate during sleep is associated with respiratory events that fragment sleep",
+      "effect_size": 0.74
+    },
+    {
+      "edge_id": "EDGE-009",
+      "source_id": "SW-SLP-004",
+      "target_id": "SW-MHL-001",
+      "relationship": "increases",
+      "strength": 0.5,
+      "evidence_ids": ["C007", "C023"],
+      "description": "Good sleep efficiency improves next-day mood and mental health outcomes",
+      "effect_size": 0.48
+    },
+    {
+      "edge_id": "EDGE-010",
+      "source_id": "SW-SLP-001",
+      "target_id": "SW-CVS-001",
+      "relationship": "increases",
+      "strength": 0.55,
+      "evidence_ids": ["C012", "C019"],
+      "description": "Adequate total sleep time supports higher heart rate variability through enhanced autonomic recovery",
+      "effect_size": 0.5
+    },
+    {
+      "edge_id": "EDGE-011",
+      "source_id": "SW-CIR-001",
+      "target_id": "SW-MHL-001",
+      "relationship": "decreases",
+      "strength": 0.6,
+      "evidence_ids": ["C006", "C026"],
+      "description": "Circadian disruption from irregular bedtimes negatively impacts mood and mental health",
+      "effect_size": 0.52
+    },
+    {
+      "edge_id": "EDGE-012",
+      "source_id": "SW-SLP-002",
+      "target_id": "SW-MHL-001",
+      "relationship": "decreases",
+      "strength": 0.55,
+      "evidence_ids": ["C010", "C022"],
+      "description": "Difficulty falling asleep increases pre-sleep anxiety and worsens mood state",
+      "effect_size": 0.5
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "metadata": {
+    "fileId": "sw-recommendations-environmental",
+    "version": "1.0.0",
+    "lastUpdated": "2026-06-01",
+    "schema": "recommendation-schema-v1",
+    "description": "Environmental recommendations for optimizing sleep conditions",
+    "totalRecords": 4
+  },
+  "records": [
+    {
+      "recommendation_id": "REC-ENV-001",
+      "title": "Optimize Bedroom Temperature",
+      "description": "Maintain bedroom temperature between 18-20°C (65-68°F) to support the natural core body temperature drop that initiates sleep.",
+      "category": "environmental",
+      "evidence_level": "Moderate",
+      "conditions": ["night_sweats", "restless_sleep", "waso_>30min"],
+      "priority": 1,
+      "tags": ["temperature", "thermoregulation", "bedroom_environment"],
+      "icon": "thermometer"
+    },
+    {
+      "recommendation_id": "REC-ENV-002",
+      "title": "Eliminate Light Sources in Bedroom",
+      "description": "Use blackout curtains, cover LED indicators, and remove all light-emitting devices to ensure complete darkness during sleep.",
+      "category": "environmental",
+      "evidence_level": "High",
+      "conditions": ["light_sensitivity", "difficulty_staying_asleep", "circadian_disruption"],
+      "priority": 1,
+      "tags": ["light", "darkness", "melatonin", "circadian"],
+      "icon": "dark"
+    },
+    {
+      "recommendation_id": "REC-ENV-003",
+      "title": "Reduce Noise Disruption",
+      "description": "Use white noise machines, earplugs, or soundproofing to minimize environmental noise that can fragment sleep.",
+      "category": "environmental",
+      "evidence_level": "Moderate",
+      "conditions": ["noise_sensitivity", "frequent_awakenings", "waso_>30min"],
+      "priority": 2,
+      "tags": ["noise", "sound", "white_noise", "sleep_continuity"],
+      "icon": "quiet"
+    },
+    {
+      "recommendation_id": "REC-ENV-004",
+      "title": "Use Blue Light Filtering After Sunset",
+      "description": "Enable blue light filters on all screens and use dim, warm-toned lighting in the evening to support natural melatonin production.",
+      "category": "environmental",
+      "evidence_level": "High",
+      "conditions": ["evening_screen_use", "sol_>30min", "circadian_disruption"],
+      "priority": 2,
+      "tags": ["blue_light", "screens", "melatonin", "evening_routine"],
+      "icon": "light_filter"
+    }
+  ]
+}
